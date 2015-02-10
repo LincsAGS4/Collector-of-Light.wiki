@@ -157,3 +157,75 @@ Story = As an animal expert, I want the creatures to be animated realistically a
     Status = Pending
 
 --------
+
+Story = As a herbologist i would like the he in game fauna to animate with wind appropriately and for fruit to roll realistically.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a fan of all things music i would like a digital download of the sountrack used within the game available for download.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As someone who is colour blind i would like the game to feature colours suitable for me.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a perfectionist i would like some form of hidden collectibles to work towards collecting them all.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a achievement collector i would like a reward system for hitting certain milestones.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a social blogger i would like a way to export scores to social medias to share with friends.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a gamer interested in graphics, I would like a fully modeled 3D world to enjoy and explore so that the game looks visually good and enjoyable.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a fan of textures, I would like all game models to be textured accurately and appropriately so that the game world looks more realistic.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
+
+Story = As a casual gamer i would like the game play and controls to be simple so i won't have to remember complicated movements when jumping in and out of the game.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 = 
+    Status = Pending
+
+--------
