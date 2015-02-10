@@ -8,23 +8,65 @@ Status should show either:
     <Who> - The name of the person the story is assigned to
     TestMe - The story has been completed and needs approval* from the group
 
-*Work that have been approved should have its story moved to the Completed page.
+*Work that has been approved should have its story moved to the Completed page.
+
+---
+
+Story = As an explorer, I want the game to have infinitely generating terrain so I don’t feel contained within a limited game world.
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 =  
+Status = <Alex>
+
+---
+
+
+Story = As a player, I want the light to be generated in strings so that I can easily collect many in one sweep.
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 =  
+Status = <Alex>
 
 ---
 
 System = The Ellek needs to move around and its speed should adjust to the steepness of the terrain
 
 Estimated Time = 4hrs
-Acceptance Criteria 1 =  
-Status = Pending  
+Acceptance Criteria 1 = The Ellek should move at a constant speed on flat surfaces.  
+Acceptance Criteria 2 = The Ellek's speed should adjust if it is moving on a slope (faster going downhill, slower going uphill).  
+Acceptance Criteria 3 = The speed at which the Ellek can turn should be constant, but adjustable through code.  
+Acceptance Criteria 4 = The Ellek's model should always be rotated relative to the surface it's travelling over.    
+Status = <Conner>
 
 ---
 
 System = The game needs a main menu which can take players into the game, exit the game and display a screen explaining the game's controls.
 
 Estimated Time = 4hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
+Acceptance Criteria 1 = A "Start Game" button which takes the player into a new instance of the gameplay itself.  
+Acceptance Criteria 2 = A "Gameplay Explanation" button, which takes the player to a screen that informs them how to control the game and the game's goals.  
+Acceptance Criteria 3 = An "Upgrade Store" button, currently liking nowhere until the upgrade system is implemented.  
+Acceptance Criteria 4 = An "Exit Game" button, which closes the game down.  
+Status = <Conner>
+
+---
+
+
+Story = As a player, I want a detailed model for the Ellek to be created so that the only object permanently on-screen is not boring.  
+
+Estimated Time = 8hrs  
+Acceptance Criteria 1 =  
+Status = <Matt>  
+
+---
+
+Story = As someone seeking immersion, I want the animals in the game to fit the game world so that the world seems cohesive.
+
+Estimated Time = 16hrs  (8hrs for the larger, basic creatures, 8hrs for the smaller, complex creatures)  
+Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
+Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs.  
+Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
+Status = <Nathan>  
 
 ---
 
@@ -36,34 +78,10 @@ Status = Pending
 
 ---
 
-Story = As an explorer, I want the game to have infinitely generating terrain so I don’t feel contained within a limited game world.
-
-Estimated Time = 4hrs  
-Acceptance Criteria 1 =  
-Status = Pending  
-
----
-
 Story = As a wheelchair user, I want the menu to be navigable with the wheelchair so that I don't have to pick up a controller to navigate the menus after playing the game without one.
 
 Estimated Time = 2hrs  
 Acceptance Criteria 1 =   
-Status = Pending  
-
----
-
-Story = As a player, I want the light to be generated in strings so that I can easily collect many in one sweep.
-
-Estimated Time = 4hrs  
-Acceptance Criteria 1 =  
-Status = Pending  
-
----
-
-Story = As a player, I want a detailed model for the Ellek to be created so that the only object permanently on-screen is not boring.
-
-Estimated Time = 4hrs  
-Acceptance Criteria 1 =  
 Status = Pending  
 
 ---
@@ -100,7 +118,6 @@ Status = Pending
 
 ---
 
-
 Story = As a player, I want the game to be filled with obstacles so that there is a challenge in the game.
 
 Estimated Time = 4hrs  
@@ -117,19 +134,11 @@ Status = Pending
 
 ---
 
-Story = As a challenge-seeker, I want there to be mobile obstacles (e.g. animals) that move around in different ways so that they present a greater challenge than static obstacles.
+Story = As a challenge-seeker, I want there to be mobile obstacles (e.g. animals) that move around differently so that they're more challenging.
 
 Estimated Time = 8hrs (2hrs / Animal AI)
 Acceptance Criteria 1 =
 Status = Pending
-
----
-
-Story = As someone seeking immersion, I want the animals in the game to fit the game world so that the world seems cohesive.
-
-Estimated Time = 8hrs  (4hrs modelling, 4hrs texturing)
-Acceptance Criteria 1 =  
-Status = Pending  
 
 ---
 
