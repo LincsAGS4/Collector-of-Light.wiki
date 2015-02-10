@@ -16,7 +16,7 @@ Story = As an explorer, I want the game to have infinitely generating terrain so
 
 Estimated Time = 4hrs  
 Acceptance Criteria 1 =  
-Status = <Alex>
+Status = Alex
 
 ---
 
@@ -25,7 +25,7 @@ Story = As a player, I want the light to be generated in strings so that I can e
 
 Estimated Time = 4hrs  
 Acceptance Criteria 1 =  
-Status = <Alex>
+Status = Alex
 
 ---
 
@@ -36,7 +36,7 @@ Acceptance Criteria 1 = The Ellek should move at a constant speed on flat surfac
 Acceptance Criteria 2 = The Ellek's speed should adjust if it is moving on a slope (faster going downhill, slower going uphill).  
 Acceptance Criteria 3 = The speed at which the Ellek can turn should be constant, but adjustable through code.  
 Acceptance Criteria 4 = The Ellek's model should always be rotated relative to the surface it's travelling over.    
-Status = <Conner>
+Status = Conner
 
 ---
 
@@ -47,7 +47,7 @@ Acceptance Criteria 1 = A "Start Game" button which takes the player into a new 
 Acceptance Criteria 2 = A "Gameplay Explanation" button, which takes the player to a screen that informs them how to control the game and the game's goals.  
 Acceptance Criteria 3 = An "Upgrade Store" button, currently liking nowhere until the upgrade system is implemented.  
 Acceptance Criteria 4 = An "Exit Game" button, which closes the game down.  
-Status = <Conner>
+Status = Conner
 
 ---
 
@@ -56,7 +56,7 @@ Story = As a player, I want a detailed model for the Ellek to be created so that
 
 Estimated Time = 8hrs  
 Acceptance Criteria 1 =  
-Status = <Matt>  
+Status = Matt  
 
 ---
 
@@ -66,7 +66,7 @@ Estimated Time = 16hrs  (8hrs for the larger, basic creatures, 8hrs for the smal
 Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
 Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs.  
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
-Status = <Nathan>  
+Status = Nathan  
 
 ---
 
