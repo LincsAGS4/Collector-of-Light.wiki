@@ -62,7 +62,7 @@ Story = As a player, I want a detailed model for the Ellek to be created so that
 Estimated Time = 8hrs  
 Acceptance Criteria 1 =  Final polycount should be no larger than 5000 polygons for the model.  
 Acceptance Criteria 2 = The Ellek Model should look like the design document Ellek.  
-Acceptance Criteria 3 = The model should be rigged for later animation. 
+Acceptance Criteria 3 = The model should be rigged for later animation.   
 Status = Matt  
 
 ---
