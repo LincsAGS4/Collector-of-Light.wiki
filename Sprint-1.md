@@ -28,7 +28,8 @@ Story = As a player, I want the light collectables to be generated in strings so
 Estimated Time = 4hrs  
 Acceptance Criteria 1 = Orbs must be generated in lines of 5 to 15.  
 Acceptance Criteria 2 = Lines must be mostly straight with only a slight bend.   
-Acceptance Criteria 3 = Graphical lines should link orbs, and they must sever when one of them is picked up.  
+Acceptance Criteria 3 = Graphical lines should link orbs, and they must sever when one of them is picked up.   
+Acceptance Criteria 4: Orbs should generate far ahead of the player so that they don’t appear to pop in.  
 Status = Alex  
 
 ---
