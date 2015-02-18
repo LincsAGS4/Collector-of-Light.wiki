@@ -93,11 +93,14 @@ Status = Pending
 
 ---
 
-Story = As a player, I want the obstacles to be varied in appearance so that game world does not seem bland and repetitive.  
+Story = As Brandon, I want the game's obstacles to be varied so that the game world doesn't appear bland and repetitive.
 
 Estimated Time = 4hrs  
-Acceptance Criteria 1 =  
-Status = Pending  
+Acceptance Criteria 1 = All five types of immobile obstacles must be implemented.  
+Acceptance Criteria 2 = Each type of obstacle must have random variation.
+Acceptance Criteria 3 = Large tree obstacles must only spawn at the top of hills.  
+Acceptance Criteria 4 = Log obstacles must roll down hills and only spawn near the bottom of them.  
+Status = Alex
 
 ---
 
@@ -113,7 +116,7 @@ Story = As a player I want large trees to be generated atop the hills in the gam
 
 Estimated Time = 2hrs  
 Acceptance Criteria 1 =  
-Status = Pending  
+Status = NULLIFIED
 
 ---
 
@@ -125,11 +128,12 @@ Status = Pending
 
 ---
 
-Story = As a player, I want the game to be filled with obstacles so that there is a challenge in the game.  
+Story = As a player, I want the game to be filled with obstacles so that the game is challenging.   
 
 Estimated Time = 4hrs  
-Acceptance Criteria 1 =  
-Status = Pending  
+Acceptance Criteria 1 = Obstacles must be spawned in front of the player.
+Acceptance Criteria 2 = The rate of obstacle generation must scale with the amount of light the player has collected.
+Status = Alex
 
 ---
 
