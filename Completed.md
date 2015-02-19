@@ -41,3 +41,11 @@ Status = Conner
 
 ---
 
+Story = As a wheelchair user, I want the menu to be navigable with the wheelchair so that I don't have to pick up a controller to navigate the menus after playing the game without one.  
+
+Estimated Time = 2hrs  
+Acceptance Criteria 1 =   
+Status = Conner
+
+---
+
