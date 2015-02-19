@@ -30,3 +30,14 @@ Status = Alex
 
 ---
 
+System = The game needs a main menu which can take players into the game, exit the game and display a screen explaining the game's controls.  
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = A "Start Game" button which takes the player into a new instance of the gameplay itself.  
+Acceptance Criteria 2 = A "Gameplay Explanation" button, which takes the player to a screen that informs them how to control the game and the game's goals.  
+Acceptance Criteria 3 = An "Upgrade Store" button, currently liking nowhere until the upgrade system is implemented.  
+Acceptance Criteria 4 = An "Exit Game" button, which closes the game down.  
+Status = Conner  
+
+---
+
