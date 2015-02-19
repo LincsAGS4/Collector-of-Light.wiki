@@ -21,8 +21,6 @@ Status = Conner
 
 ---
 
-
-
 Story = As a player, I want a detailed model for the Ellek to be created so that the only object permanently on-screen is not boring.  
 
 Estimated Time = 8hrs  
@@ -64,13 +62,6 @@ Status = Alex
 
 ---
 
-Story = As a wheelchair user, I want the game to be controllable with a Kinect and my chair so that I don’t have to use a controller to engage with a movement game.  
-
-Estimated Time = 4hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
-
----
 
 Story = As a player I want large trees to be generated atop the hills in the game to serve as landmarks for navigation.  
 
